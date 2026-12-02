@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": {
+    "raw_checksum_unchanged": true,
+    "phase02_split_unchanged": true,
+    "twenty_experiments": true,
+    "ten_models_per_scenario": true,
+    "metrics_finite": true,
+    "predictions_finite": true,
+    "prediction_row_count": true,
+    "all_model_roundtrips": true,
+    "target_not_in_features": true,
+    "selected_features_verified_on_training": true,
+    "raw_inference_schema": true,
+    "adaboost_absent_from_paper_tables": true
+  },
+  "raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "random_state": 42,
+  "split": {
+    "train_rows": 5285,
+    "test_rows": 1322
+  },
+  "training_only_numeric_correlations": {
+    "Hours_Studied": 0.43663260129472276,
+    "Attendance": 0.5791613467672984,
+    "Sleep_Hours": -0.0232289530828445,
+    "Previous_Scores": 0.17294985868879315,
+    "Tutoring_Sessions": 0.15604888679856724,
+    "Physical_Activity": 0.035186320869941515
+  },
+  "selected_features": [
+    "Attendance",
+    "Hours_Studied"
+  ],
+  "paper_weight_interpretation": {
+    "raw_weights": [
+      7,
+      7,
+      1,
+      1,
+      1
+    ],
+    "normalized_weights": [
+      0.4117647058823529,
+      0.4117647058823529,
+      0.058823529411764705,
+      0.058823529411764705,
+      0.058823529411764705
+    ],
+    "basis": "Paper text says linear models receive weight 7 each and remaining members weight 1; PDF text extraction renders the range ambiguously as '1,7'."
+  },
+  "methodology": {
+    "test_usage": "One final evaluation per fixed configuration; no tuning or selection on test data.",
+    "parameter_selection": "XGBoost values copied from paper; other standalone parameters are documented project assumptions using library defaults plus CPU/reproducibility controls.",
+    "feature_selection": "Paper-specified Attendance and Hours_Studied, independently verified as top two numeric Pearson correlations on training only.",
+    "preprocessing": "Each experiment fits a fresh Phase 02-compatible transformer on the fixed training rows only."
+  },
+  "artifacts": {
+    "metrics_csv": "results/metrics/phase03_model_metrics.csv",
+    "predictions_parquet": "results/experiments/phase03/predictions_and_residuals.parquet",
+    "predictions_csv": "results/experiments/phase03/predictions_and_residuals.csv",
+    "configurations": "results/experiments/phase03/model_configurations.json",
+    "models_directory": "models/phase03"
+  },
+  "roundtrip_checks": {
+    "full_features__linear_regression": true,
+    "full_features__ridge_regression": true,
+    "full_features__knn_regressor": true,
+    "full_features__xgboost": true,
+    "full_features__catboost": true,
+    "full_features__adaboost": true,
+    "full_features__random_forest": true,
+    "full_features__svr": true,
+    "full_features__bagging_regressor": true,
+    "full_features__weighted_voting": true,
+    "selected_features__linear_regression": true,
+    "selected_features__ridge_regression": true,
+    "selected_features__knn_regressor": true,
+    "selected_features__xgboost": true,
+    "selected_features__catboost": true,
+    "selected_features__adaboost": true,
+    "selected_features__random_forest": true,
+    "selected_features__svr": true,
+    "selected_features__bagging_regressor": true,
+    "selected_features__weighted_voting": true
+  }
+}

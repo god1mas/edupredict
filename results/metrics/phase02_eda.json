@@ -1,0 +1,338 @@
+{
+  "scope": "All original rows; descriptive only. Do not use for feature selection or fitting.",
+  "raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "shape": {
+    "rows": 6607,
+    "columns": 20
+  },
+  "column_dtypes": {
+    "Hours_Studied": "int64",
+    "Attendance": "int64",
+    "Parental_Involvement": "str",
+    "Access_to_Resources": "str",
+    "Extracurricular_Activities": "str",
+    "Sleep_Hours": "int64",
+    "Previous_Scores": "int64",
+    "Motivation_Level": "str",
+    "Internet_Access": "str",
+    "Tutoring_Sessions": "int64",
+    "Family_Income": "str",
+    "Teacher_Quality": "str",
+    "School_Type": "str",
+    "Peer_Influence": "str",
+    "Physical_Activity": "int64",
+    "Learning_Disabilities": "str",
+    "Parental_Education_Level": "str",
+    "Distance_from_Home": "str",
+    "Gender": "str",
+    "Exam_Score": "int64"
+  },
+  "missing_values_total": 235,
+  "missing_values_by_column": {
+    "Hours_Studied": 0,
+    "Attendance": 0,
+    "Parental_Involvement": 0,
+    "Access_to_Resources": 0,
+    "Extracurricular_Activities": 0,
+    "Sleep_Hours": 0,
+    "Previous_Scores": 0,
+    "Motivation_Level": 0,
+    "Internet_Access": 0,
+    "Tutoring_Sessions": 0,
+    "Family_Income": 0,
+    "Teacher_Quality": 78,
+    "School_Type": 0,
+    "Peer_Influence": 0,
+    "Physical_Activity": 0,
+    "Learning_Disabilities": 0,
+    "Parental_Education_Level": 90,
+    "Distance_from_Home": 67,
+    "Gender": 0,
+    "Exam_Score": 0
+  },
+  "duplicate_rows": 0,
+  "numeric_descriptive": {
+    "Hours_Studied": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 19.975329196306948,
+      "std": 5.9905943365787415,
+      "min": 1.0,
+      "q25": 16.0,
+      "median": 20.0,
+      "q75": 24.0,
+      "max": 44.0
+    },
+    "Attendance": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 79.97744816104132,
+      "std": 11.547474961482814,
+      "min": 60.0,
+      "q25": 70.0,
+      "median": 80.0,
+      "q75": 90.0,
+      "max": 100.0
+    },
+    "Sleep_Hours": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 7.029060087785682,
+      "std": 1.4681202267434879,
+      "min": 4.0,
+      "q25": 6.0,
+      "median": 7.0,
+      "q75": 8.0,
+      "max": 10.0
+    },
+    "Previous_Scores": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 75.07053125472983,
+      "std": 14.399784350759024,
+      "min": 50.0,
+      "q25": 63.0,
+      "median": 75.0,
+      "q75": 88.0,
+      "max": 100.0
+    },
+    "Tutoring_Sessions": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 1.4937187831088239,
+      "std": 1.2305704213240194,
+      "min": 0.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 8.0
+    },
+    "Physical_Activity": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 2.9676101104888755,
+      "std": 1.0312310926271286,
+      "min": 0.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 6.0
+    },
+    "Exam_Score": {
+      "count": 6607,
+      "missing": 0,
+      "mean": 67.23565914938702,
+      "std": 3.890455781261732,
+      "min": 55.0,
+      "q25": 65.0,
+      "median": 67.0,
+      "q75": 69.0,
+      "max": 101.0
+    }
+  },
+  "categorical_distributions": {
+    "Parental_Involvement": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Medium": 3362,
+        "High": 1908,
+        "Low": 1337
+      }
+    },
+    "Access_to_Resources": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Medium": 3319,
+        "High": 1975,
+        "Low": 1313
+      }
+    },
+    "Extracurricular_Activities": {
+      "non_missing_unique": 2,
+      "counts": {
+        "Yes": 3938,
+        "No": 2669
+      }
+    },
+    "Motivation_Level": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Medium": 3351,
+        "Low": 1937,
+        "High": 1319
+      }
+    },
+    "Internet_Access": {
+      "non_missing_unique": 2,
+      "counts": {
+        "Yes": 6108,
+        "No": 499
+      }
+    },
+    "Family_Income": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Low": 2672,
+        "Medium": 2666,
+        "High": 1269
+      }
+    },
+    "Teacher_Quality": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Medium": 3925,
+        "High": 1947,
+        "Low": 657,
+        "<MISSING>": 78
+      }
+    },
+    "School_Type": {
+      "non_missing_unique": 2,
+      "counts": {
+        "Public": 4598,
+        "Private": 2009
+      }
+    },
+    "Peer_Influence": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Positive": 2638,
+        "Neutral": 2592,
+        "Negative": 1377
+      }
+    },
+    "Learning_Disabilities": {
+      "non_missing_unique": 2,
+      "counts": {
+        "No": 5912,
+        "Yes": 695
+      }
+    },
+    "Parental_Education_Level": {
+      "non_missing_unique": 3,
+      "counts": {
+        "High School": 3223,
+        "College": 1989,
+        "Postgraduate": 1305,
+        "<MISSING>": 90
+      }
+    },
+    "Distance_from_Home": {
+      "non_missing_unique": 3,
+      "counts": {
+        "Near": 3884,
+        "Moderate": 1998,
+        "Far": 658,
+        "<MISSING>": 67
+      }
+    },
+    "Gender": {
+      "non_missing_unique": 2,
+      "counts": {
+        "Male": 3814,
+        "Female": 2793
+      }
+    }
+  },
+  "target_distribution": {
+    "55": 1,
+    "56": 1,
+    "57": 4,
+    "58": 22,
+    "59": 40,
+    "60": 77,
+    "61": 171,
+    "62": 264,
+    "63": 371,
+    "64": 501,
+    "65": 679,
+    "66": 751,
+    "67": 717,
+    "68": 759,
+    "69": 624,
+    "70": 542,
+    "71": 408,
+    "72": 304,
+    "73": 141,
+    "74": 106,
+    "75": 48,
+    "76": 16,
+    "77": 5,
+    "78": 4,
+    "79": 3,
+    "80": 5,
+    "82": 4,
+    "83": 1,
+    "84": 3,
+    "85": 1,
+    "86": 4,
+    "87": 2,
+    "88": 3,
+    "89": 3,
+    "91": 1,
+    "92": 2,
+    "93": 2,
+    "94": 4,
+    "95": 2,
+    "96": 1,
+    "97": 3,
+    "98": 3,
+    "99": 2,
+    "100": 1,
+    "101": 1
+  },
+  "target_101_count": 1,
+  "numeric_pearson_with_target": {
+    "Hours_Studied": 0.44545495407528174,
+    "Attendance": 0.5810718633120632,
+    "Sleep_Hours": -0.017021628571502398,
+    "Previous_Scores": 0.17507908702291072,
+    "Tutoring_Sessions": 0.1565251853922526,
+    "Physical_Activity": 0.027824436180257393,
+    "Exam_Score": 1.0
+  },
+  "iqr_outliers": {
+    "Hours_Studied": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": 4.0,
+      "upper_fence": 36.0,
+      "count": 43
+    },
+    "Attendance": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": 40.0,
+      "upper_fence": 120.0,
+      "count": 0
+    },
+    "Sleep_Hours": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": 3.0,
+      "upper_fence": 11.0,
+      "count": 0
+    },
+    "Previous_Scores": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": 25.5,
+      "upper_fence": 125.5,
+      "count": 0
+    },
+    "Tutoring_Sessions": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": -0.5,
+      "upper_fence": 3.5,
+      "count": 430
+    },
+    "Physical_Activity": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": -1.0,
+      "upper_fence": 7.0,
+      "count": 0
+    },
+    "Exam_Score": {
+      "method": "Tukey 1.5xIQR; diagnostic only, no removal",
+      "lower_fence": 59.0,
+      "upper_fence": 75.0,
+      "count": 104
+    }
+  }
+}

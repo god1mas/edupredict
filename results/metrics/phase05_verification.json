@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "checks": {
+    "phase03_and_phase04_passed": true,
+    "raw_checksum_unchanged": true,
+    "split_integrity": true,
+    "phase03_models_unchanged": true,
+    "fold_isolation_and_fold_fitted_preprocessing": true,
+    "each_training_row_has_one_oof_prediction": true,
+    "weights_finite_positive_normalized": true,
+    "weights_frozen_before_test": true,
+    "baseline_metrics_consistent": true,
+    "baseline_predictions_consistent": true,
+    "all_metrics_and_predictions_finite": true,
+    "serialization_roundtrip": true,
+    "raw_inference_schema": true,
+    "comparison_figure_valid": true
+  },
+  "protocol": {
+    "dataset": "Dataset 2 full features only",
+    "members": [
+      "linear_regression",
+      "ridge_regression",
+      "catboost",
+      "xgboost",
+      "svr"
+    ],
+    "n_splits": 5,
+    "random_state": 42,
+    "adaptive_formula": "w_i = (1 / OOF_RMSE_i) / sum_j(1 / OOF_RMSE_j)",
+    "test_history_limitation": "The fixed test set was already evaluated in Phase 03. Phase 05 freezes weights from training OOF only, but its test comparison is a repeated analysis and not a pristine new generalization estimate."
+  },
+  "weights": {
+    "original": [
+      0.4117647058823529,
+      0.4117647058823529,
+      0.058823529411764705,
+      0.058823529411764705,
+      0.058823529411764705
+    ],
+    "equal": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "adaptive_inverse_oof_rmse": [
+      0.19193030079617496,
+      0.19193064489754122,
+      0.20376390307909814,
+      0.20224748175536525,
+      0.2101276694718204
+    ]
+  },
+  "oof_rmse": {
+    "linear_regression": 2.3506200099205037,
+    "ridge_regression": 2.3506157956296727,
+    "catboost": 2.2141075958209253,
+    "xgboost": 2.2307086429252005,
+    "svr": 2.1470528212470996
+  },
+  "timing": {
+    "adaptive_weight_estimation_seconds": 37.9237042000168,
+    "final_fit_seconds": {
+      "original": 7.003719300002558,
+      "equal": 9.129813700012164,
+      "adaptive_inverse_oof_rmse": 9.988726200012024
+    },
+    "inference_seconds_1322_rows": {
+      "original": 1.5575210000097286,
+      "equal": 1.493401099985931,
+      "adaptive_inverse_oof_rmse": 1.4460611999966204
+    }
+  },
+  "results": [
+    {
+      "comparison_type": "weighting_strategy",
+      "name": "original",
+      "mae": 0.9105617111292205,
+      "rmse": 2.027279656655424,
+      "r2": 0.709243598564978,
+      "training_seconds": 7.003719300002558,
+      "weight_estimation_seconds": 0.0,
+      "inference_seconds_1322_rows": 1.5575210000097286,
+      "mae_improvement_abs_vs_original": 0.0,
+      "mae_improvement_pct_vs_original": 0.0,
+      "rmse_improvement_abs_vs_original": 0.0,
+      "rmse_improvement_pct_vs_original": 0.0,
+      "r2_improvement_abs_vs_original": 0.0,
+      "r2_improvement_pct_vs_original": 0.0
+    },
+    {
+      "comparison_type": "weighting_strategy",
+      "name": "equal",
+      "mae": 0.6960174437077138,
+      "rmse": 1.9043561989789826,
+      "r2": 0.7434344578351021,
+      "training_seconds": 9.129813700012164,
+      "weight_estimation_seconds": 0.0,
+      "inference_seconds_1322_rows": 1.493401099985931,
+      "mae_improvement_abs_vs_original": 0.21454426742150667,
+      "mae_improvement_pct_vs_original": 23.56174928061082,
+      "rmse_improvement_abs_vs_original": 0.1229234576764413,
+      "rmse_improvement_pct_vs_original": 6.0634682182545365,
+      "r2_improvement_abs_vs_original": 0.03419085927012411,
+      "r2_improvement_pct_vs_original": 4.820749787421829
+    },
+    {
+      "comparison_type": "weighting_strategy",
+      "name": "adaptive_inverse_oof_rmse",
+      "mae": 0.6889727448607512,
+      "rmse": 1.9007836396598534,
+      "r2": 0.7443961853265622,
+      "training_seconds": 9.988726200012024,
+      "weight_estimation_seconds": 37.9237042000168,
+      "inference_seconds_1322_rows": 1.4460611999966204,
+      "mae_improvement_abs_vs_original": 0.22158896626846925,
+      "mae_improvement_pct_vs_original": 24.335414454630293,
+      "rmse_improvement_abs_vs_original": 0.12649601699557045,
+      "rmse_improvement_pct_vs_original": 6.239692515055457,
+      "r2_improvement_abs_vs_original": 0.03515258676158417,
+      "r2_improvement_pct_vs_original": 4.956348824678695
+    },
+    {
+      "comparison_type": "local_benchmark",
+      "name": "phase03_svr",
+      "mae": 0.5475158207219919,
+      "rmse": 1.8493718966119796,
+      "r2": 0.758036160161349,
+      "training_seconds": 2.859848000021884,
+      "weight_estimation_seconds": 0.0,
+      "inference_seconds_1322_rows": 1.3627735000045504,
+      "mae_improvement_abs_vs_original": 0.36304589040722857,
+      "mae_improvement_pct_vs_original": 39.87054210274252,
+      "rmse_improvement_abs_vs_original": 0.17790776004344422,
+      "rmse_improvement_pct_vs_original": 8.775689109264473,
+      "r2_improvement_abs_vs_original": 0.04879256159637102,
+      "r2_improvement_pct_vs_original": 6.879520900166552
+    },
+    {
+      "comparison_type": "journal_benchmark",
+      "name": "journal_weighted_voting_table11",
+      "mae": 0.443,
+      "rmse": 1.7981,
+      "r2": 0.7716,
+      "training_seconds": null,
+      "weight_estimation_seconds": null,
+      "inference_seconds_1322_rows": null,
+      "mae_improvement_abs_vs_original": 0.46756171112922046,
+      "mae_improvement_pct_vs_original": 51.348712054823864,
+      "rmse_improvement_abs_vs_original": 0.22917965665542384,
+      "rmse_improvement_pct_vs_original": 11.30478747236684,
+      "r2_improvement_abs_vs_original": 0.06235640143502197,
+      "r2_improvement_pct_vs_original": 8.79195830053151
+    }
+  ],
+  "roundtrip": {
+    "original": true,
+    "equal": true,
+    "adaptive_inverse_oof_rmse": true
+  },
+  "integrity": {
+    "raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+    "split_sha256": "081f83a88991a2a79f7e4e7f7b52c413b58beefaa34ef037ce3f0516a879d6e7",
+    "phase03_model_sha256": {
+      "full_features__adaboost.joblib": "88ff36fd967dcfc404a85c44f116158d8cda6127286efd8abf9d6921ffad47a2",
+      "full_features__bagging_regressor.joblib": "4128ef1f42c680bc5e39bfefe3542674077bc9f168e313ac97f88054cda6bd7f",
+      "full_features__catboost.joblib": "7830deb13975aa99de04f99e1a6cf909956082bf9d5ae0363103362a4a6ed3aa",
+      "full_features__knn_regressor.joblib": "eb4fa1d9a4ff87574fde56a3825d9e5a649e42fbbc9b5f3237b7d04a3fcc3cef",
+      "full_features__linear_regression.joblib": "e71ee4b9fd24d09c94030f51970c1a070ac1bf1be50bef9700a78a5f24e1063a",
+      "full_features__random_forest.joblib": "a235b693ba31245f3347cc21ef9f916349f69350b72778b65bd9a7bf2052617e",
+      "full_features__ridge_regression.joblib": "45a11a37fb0426ce3c241124bc684baa0a8e62d79b07d3bc984c8389052dece8",
+      "full_features__svr.joblib": "ac1e5c9193dd31a5efdaa7e2795f6b59dffde2c70d75143bec2dbff9a434980d",
+      "full_features__weighted_voting.joblib": "6f8451871ccd7eae4c02a628bb4a001fad47311413cff32f2b46d0d781361728",
+      "full_features__xgboost.joblib": "1e6f39815b44da9093cc3f9a56fc60b5c5f3dbac972edae695709daf4c90f2b3",
+      "selected_features__adaboost.joblib": "1d24fc9bb54d6448d2897e12fd4931773a4629592b5a9ad3380bd9aa3cc8c82d",
+      "selected_features__bagging_regressor.joblib": "88241b65ec09e2f6cd618b6ddb4d4952efd51ec8763ff718b0618423691389a0",
+      "selected_features__catboost.joblib": "a00a8329f979d508d951850630fa2bd6502f83f4e958716bb33e53f18fdbe14a",
+      "selected_features__knn_regressor.joblib": "fddbc757505e2e9b1fd34510a66d5f3fbf886749ae41fe9f8f22464f3d0b6cdb",
+      "selected_features__linear_regression.joblib": "e69d69e30812a3bb07306a49529c9b57112a85c3667a0391e9c98581c84fcf00",
+      "selected_features__random_forest.joblib": "f42897444296f76de3da1dc868b6a14a6231eaad17a641a302de9efd6c37c897",
+      "selected_features__ridge_regression.joblib": "316d2a6f15d98667bf90a0b06f5c01c045ec4bc6c8f986dce00829aea6d59ea5",
+      "selected_features__svr.joblib": "d103e8acffddb5ddc2d264335ba1cc54a1b02cf487052b6bc8ef860fad6d3443",
+      "selected_features__weighted_voting.joblib": "c53aa3b9bccd3d6fe61d17506de3b3e48b343b123f34ec41262b662b4ac60170",
+      "selected_features__xgboost.joblib": "f692838179610e6af10d090834227c6ab375bdadf2e7ca0f3ddf8661b0929e4f"
+    }
+  },
+  "artifacts": {
+    "weight_estimation": "results/experiments/phase05/weight_estimation.json",
+    "oof_predictions": "results/experiments/phase05/adaptive_oof_predictions.csv",
+    "metrics": "results/metrics/phase05_weighting_metrics.csv",
+    "predictions_csv": "results/experiments/phase05/test_predictions.csv",
+    "predictions_parquet": "results/experiments/phase05/test_predictions.parquet",
+    "equal_pipeline": "models/phase05/full_features__weighted_voting__equal.joblib",
+    "adaptive_pipeline": "models/phase05/full_features__weighted_voting__adaptive_inverse_oof_rmse.joblib",
+    "original_pipeline": "models/phase03/full_features__weighted_voting.joblib",
+    "figure": "results/figures/05_weighting_comparison.png"
+  }
+}

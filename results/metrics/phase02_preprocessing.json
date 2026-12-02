@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "checks": {
+    "raw_sha256_unchanged": true,
+    "all_rows_accounted_for": true,
+    "split_80_20": true,
+    "split_no_overlap": true,
+    "features_exclude_target_and_row_id": true,
+    "train_only_numeric_imputation": true,
+    "train_only_categorical_imputation": true,
+    "train_only_scaler_fit_count": true,
+    "one_101_corrected_to_100": true,
+    "transformed_missing_free": true,
+    "transformed_finite": true,
+    "encoding_schema_consistent": true,
+    "saved_pipeline_roundtrip": true,
+    "figures_created": true
+  },
+  "source_raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "random_state": 42,
+  "train_fraction_configured": 0.8,
+  "test_fraction_configured": 0.2,
+  "split": {
+    "train_rows": 5285,
+    "test_rows": 1322,
+    "train_fraction_actual": 0.7999091872256697,
+    "test_fraction_actual": 0.20009081277433025,
+    "row_identity": "Original zero-based CSV row position, stored in split_indices.npz and parquet indexes"
+  },
+  "target_correction": {
+    "value": 101,
+    "replacement": 100,
+    "train_rows_affected": 1,
+    "test_rows_affected": 0
+  },
+  "before": {
+    "rows": 6607,
+    "columns": 20,
+    "missing_cells": 235,
+    "target_min": 55,
+    "target_max": 101
+  },
+  "after": {
+    "feature_columns": [
+      "Hours_Studied",
+      "Attendance",
+      "Sleep_Hours",
+      "Previous_Scores",
+      "Tutoring_Sessions",
+      "Physical_Activity",
+      "Parental_Involvement",
+      "Access_to_Resources",
+      "Extracurricular_Activities",
+      "Motivation_Level",
+      "Internet_Access",
+      "Family_Income",
+      "Teacher_Quality",
+      "School_Type",
+      "Peer_Influence",
+      "Learning_Disabilities",
+      "Parental_Education_Level",
+      "Distance_from_Home",
+      "Gender"
+    ],
+    "train_feature_shape": [
+      5285,
+      19
+    ],
+    "test_feature_shape": [
+      1322,
+      19
+    ],
+    "train_feature_missing_cells": 0,
+    "test_feature_missing_cells": 0,
+    "target_min": 55,
+    "target_max": 100
+  },
+  "fitted_training_statistics": {
+    "numeric_means": {
+      "Hours_Studied": 19.967076631977296,
+      "Attendance": 79.87360454115421,
+      "Sleep_Hours": 7.024408703878903,
+      "Previous_Scores": 75.06111636707664,
+      "Tutoring_Sessions": 1.499526963103122,
+      "Physical_Activity": 2.968590350047304
+    },
+    "categorical_modes": {
+      "Parental_Involvement": "Medium",
+      "Access_to_Resources": "Medium",
+      "Extracurricular_Activities": "Yes",
+      "Motivation_Level": "Medium",
+      "Internet_Access": "Yes",
+      "Family_Income": "Low",
+      "Teacher_Quality": "Medium",
+      "School_Type": "Public",
+      "Peer_Influence": "Positive",
+      "Learning_Disabilities": "No",
+      "Parental_Education_Level": "High School",
+      "Distance_from_Home": "Near",
+      "Gender": "Male"
+    },
+    "encoder_categories": {
+      "Parental_Involvement": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "Access_to_Resources": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "Extracurricular_Activities": [
+        "No",
+        "Yes"
+      ],
+      "Motivation_Level": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "Internet_Access": [
+        "No",
+        "Yes"
+      ],
+      "Family_Income": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "Teacher_Quality": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "School_Type": [
+        "Private",
+        "Public"
+      ],
+      "Peer_Influence": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "Learning_Disabilities": [
+        "No",
+        "Yes"
+      ],
+      "Parental_Education_Level": [
+        "College",
+        "High School",
+        "Postgraduate"
+      ],
+      "Distance_from_Home": [
+        "Far",
+        "Moderate",
+        "Near"
+      ],
+      "Gender": [
+        "Female",
+        "Male"
+      ]
+    },
+    "scaler_mean": {
+      "Hours_Studied": 19.967076631977296,
+      "Attendance": 79.87360454115421,
+      "Sleep_Hours": 7.024408703878903,
+      "Previous_Scores": 75.06111636707664,
+      "Tutoring_Sessions": 1.499526963103122,
+      "Physical_Activity": 2.968590350047304
+    }
+  },
+  "artifacts": {
+    "pipeline": "models\\preprocessing_dataset2.joblib",
+    "split_indices": "data/processed/dataset2_split_indices.npz",
+    "transformed_train_features": "data/processed/dataset2_X_train.parquet",
+    "transformed_test_features": "data/processed/dataset2_X_test.parquet",
+    "train_target": "data/processed/dataset2_y_train.parquet",
+    "test_target": "data/processed/dataset2_y_test.parquet",
+    "figures": [
+      "results\\figures\\02_target_distribution.png",
+      "results\\figures\\02_numeric_distributions.png",
+      "results\\figures\\02_numeric_boxplots.png",
+      "results\\figures\\02_categorical_distributions.png",
+      "results\\figures\\02_missing_values.png",
+      "results\\figures\\02_numeric_correlation_heatmap.png"
+    ]
+  },
+  "notes": [
+    "EDA uses all rows for description only and must not guide feature selection.",
+    "Fit all preprocessing on training rows only; instantiate a fresh pipeline per future CV fold.",
+    "Categorical ordinal encoding and unknown code -1 are implementation assumptions for Dataset 2.",
+    "Numeric StandardScaler is used for future distance-based regressors; no target scaling."
+  ]
+}

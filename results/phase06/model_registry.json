@@ -1,0 +1,122 @@
+{
+  "dataset2_original_weighted_voting": {
+    "dataset": "dataset2",
+    "status": "integrated",
+    "artifact": "models/phase03/full_features__weighted_voting.joblib"
+  },
+  "dataset2_equal_weighted_voting": {
+    "dataset": "dataset2",
+    "status": "integrated",
+    "artifact": "models/phase05/full_features__weighted_voting__equal.joblib"
+  },
+  "dataset2_adaptive_weighted_voting": {
+    "dataset": "dataset2",
+    "status": "integrated",
+    "artifact": "models/phase05/full_features__weighted_voting__adaptive_inverse_oof_rmse.joblib"
+  },
+  "dataset2_svr": {
+    "dataset": "dataset2",
+    "status": "integrated",
+    "artifact": "models/phase03/full_features__svr.joblib"
+  },
+  "dataset1_full_features_linear_regression": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__linear_regression.joblib"
+  },
+  "dataset1_full_features_ridge_regression": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__ridge_regression.joblib"
+  },
+  "dataset1_full_features_knn": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__knn.joblib"
+  },
+  "dataset1_full_features_svr": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__svr.joblib"
+  },
+  "dataset1_full_features_random_forest": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__random_forest.joblib"
+  },
+  "dataset1_full_features_xgboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__xgboost.joblib"
+  },
+  "dataset1_full_features_catboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__catboost.joblib"
+  },
+  "dataset1_full_features_adaboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__adaboost.joblib"
+  },
+  "dataset1_full_features_bagging_regressor": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__bagging_regressor.joblib"
+  },
+  "dataset1_full_features_weighted_voting": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/full_features__weighted_voting.joblib"
+  },
+  "dataset1_selected_features_linear_regression": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__linear_regression.joblib"
+  },
+  "dataset1_selected_features_ridge_regression": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__ridge_regression.joblib"
+  },
+  "dataset1_selected_features_knn": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__knn.joblib"
+  },
+  "dataset1_selected_features_svr": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__svr.joblib"
+  },
+  "dataset1_selected_features_random_forest": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__random_forest.joblib"
+  },
+  "dataset1_selected_features_xgboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__xgboost.joblib"
+  },
+  "dataset1_selected_features_catboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__catboost.joblib"
+  },
+  "dataset1_selected_features_adaboost": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__adaboost.joblib"
+  },
+  "dataset1_selected_features_bagging_regressor": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__bagging_regressor.joblib"
+  },
+  "dataset1_selected_features_weighted_voting": {
+    "dataset": "dataset1",
+    "status": "integrated",
+    "artifact": "models/dataset1/selected_features__weighted_voting.joblib"
+  }
+}

@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+catboost
+matplotlib
+seaborn
+shap
+lime
+joblib
+streamlit
+jupyter
+pytest
+pypdf

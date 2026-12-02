@@ -1,0 +1,742 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "datasets": {
+    "dataset1": {
+      "status": "integrated",
+      "raw_csv": "data/raw/StudentPerformanceDataset1.csv",
+      "feature_schema": [
+        "Hours Studied",
+        "Previous Scores",
+        "Extracurricular Activities",
+        "Sleep Hours",
+        "Sample Question Papers Practiced"
+      ],
+      "target": "Performance Index",
+      "metrics_source": "results/phase06/dataset1_reproduction/model_metrics.csv",
+      "metrics": {
+        "full_features__linear_regression": {
+          "mae": 1.6111213463123026,
+          "rmse": 2.0205515085050028,
+          "r2": 0.9889832909573145,
+          "mae_std": 0.08390881819023506,
+          "rmse_std": 0.10523235233597801
+        },
+        "full_features__ridge_regression": {
+          "mae": 1.61122225609473,
+          "rmse": 2.020696453297199,
+          "r2": 0.9889817103276002,
+          "mae_std": 0.0839140736730742,
+          "rmse_std": 0.10523990120636188
+        },
+        "full_features__knn": {
+          "mae": 2.3603,
+          "rmse": 2.9259357477566046,
+          "r2": 0.9768984245983586,
+          "mae_std": 0.12292679507209599,
+          "rmse_std": 0.1523856730324942
+        },
+        "full_features__svr": {
+          "mae": 1.7927646848433236,
+          "rmse": 2.2839033347856152,
+          "r2": 0.9859243822338378,
+          "mae_std": 0.09336898573326526,
+          "rmse_std": 0.11894798000240137
+        },
+        "full_features__random_forest": {
+          "mae": 1.8160763789682537,
+          "rmse": 2.274244950692249,
+          "r2": 0.9860431790904706,
+          "mae_std": 0.09458308218137722,
+          "rmse_std": 0.11844496165635517
+        },
+        "full_features__xgboost": {
+          "mae": 1.656009527683258,
+          "rmse": 2.0785389603576605,
+          "r2": 0.9883418841631926,
+          "mae_std": 0.0862466397690795,
+          "rmse_std": 0.1082523970805633
+        },
+        "full_features__catboost": {
+          "mae": 1.6609053925512336,
+          "rmse": 2.081261368312703,
+          "r2": 0.9883113252631796,
+          "mae_std": 0.0865016213296126,
+          "rmse_std": 0.10839418282169458
+        },
+        "full_features__adaboost": {
+          "mae": 2.2732031849731764,
+          "rmse": 2.892031905982522,
+          "r2": 0.9774306949089102,
+          "mae_std": 0.11839070545118568,
+          "rmse_std": 0.15061992689432557
+        },
+        "full_features__bagging_regressor": {
+          "mae": 1.8732970039682542,
+          "rmse": 2.352095891898376,
+          "r2": 0.9850712971303326,
+          "mae_std": 0.09756318981314958,
+          "rmse_std": 0.12249951688061284
+        },
+        "full_features__weighted_voting": {
+          "mae": 1.613795723147994,
+          "rmse": 2.0232648636372392,
+          "r2": 0.9889536828877148,
+          "mae_std": 0.08404810242242021,
+          "rmse_std": 0.10537366659700341
+        },
+        "selected_features__linear_regression": {
+          "mae": 1.826902537629573,
+          "rmse": 2.2895242271160945,
+          "r2": 0.9858550142457649,
+          "mae_std": 0.09514691940002655,
+          "rmse_std": 0.11924072172151806
+        },
+        "selected_features__ridge_regression": {
+          "mae": 1.8269788729640588,
+          "rmse": 2.2896693769049596,
+          "r2": 0.9858532206794394,
+          "mae_std": 0.09515089502093028,
+          "rmse_std": 0.1192482812683344
+        },
+        "selected_features__knn": {
+          "mae": 1.9958,
+          "rmse": 2.5153846624323686,
+          "r2": 0.9829265674015899,
+          "mae_std": 0.10394326890856635,
+          "rmse_std": 0.13100376008402198
+        },
+        "selected_features__svr": {
+          "mae": 1.8626727295639012,
+          "rmse": 2.3404771173047756,
+          "r2": 0.9852184210856777,
+          "mae_std": 0.09700986692940869,
+          "rmse_std": 0.121894399427977
+        },
+        "selected_features__random_forest": {
+          "mae": 1.8712444586672108,
+          "rmse": 2.3522279808342987,
+          "r2": 0.9850696203518875,
+          "mae_std": 0.0974562911919584,
+          "rmse_std": 0.12250639620508748
+        },
+        "selected_features__xgboost": {
+          "mae": 1.844145649433136,
+          "rmse": 2.320695008401623,
+          "r2": 0.9854672379178331,
+          "mae_std": 0.09604495798456318,
+          "rmse_std": 0.120864127323909
+        },
+        "selected_features__catboost": {
+          "mae": 1.8461773193595914,
+          "rmse": 2.3164720723715857,
+          "r2": 0.9855200799211874,
+          "mae_std": 0.09615076939527517,
+          "rmse_std": 0.12064419257325569
+        },
+        "selected_features__adaboost": {
+          "mae": 2.2732031849731764,
+          "rmse": 2.892031905982522,
+          "r2": 0.9774306949089102,
+          "mae_std": 0.11839070545118568,
+          "rmse_std": 0.15061992689432557
+        },
+        "selected_features__bagging_regressor": {
+          "mae": 1.8742119114811235,
+          "rmse": 2.3593734294552364,
+          "r2": 0.9849787734604556,
+          "mae_std": 0.09761083911550285,
+          "rmse_std": 0.12287853834732541
+        },
+        "selected_features__weighted_voting": {
+          "mae": 1.8250550968927208,
+          "rmse": 2.2894717784277074,
+          "r2": 0.9858556623083132,
+          "mae_std": 0.09505070283057906,
+          "rmse_std": 0.11923799014113881
+        }
+      },
+      "xai": {
+        "explained_models": [
+          "Dataset 1 full_features Weighted Voting",
+          "Dataset 1 selected_features Weighted Voting"
+        ],
+        "lime_fidelity_r2": {
+          "full_features": 0.06315280411450341,
+          "selected_features": 0.06824310407670475
+        }
+      }
+    },
+    "dataset2": {
+      "status": "integrated",
+      "raw_csv": "data/raw/StudentPerformanceFactors.csv",
+      "feature_schema": "data/processed/dataset2_feature_schema.json",
+      "target": "Exam_Score",
+      "eda": "results/metrics/phase02_eda.json",
+      "predictions_residuals": "results/experiments/phase03/predictions_and_residuals.parquet",
+      "metrics": {
+        "original_weighted_voting": {
+          "mae": 0.9105617111292205,
+          "rmse": 2.027279656655424,
+          "r2": 0.709243598564978
+        },
+        "equal_weighted_voting": {
+          "mae": 0.6960174437077138,
+          "rmse": 1.9043561989789826,
+          "r2": 0.7434344578351021
+        },
+        "adaptive_weighted_voting": {
+          "mae": 0.6889727448607512,
+          "rmse": 1.9007836396598534,
+          "r2": 0.7443961853265622
+        },
+        "svr": {
+          "mae": 0.5475158207219919,
+          "rmse": 1.8493718966119796,
+          "r2": 0.758036160161349
+        }
+      }
+    }
+  },
+  "model_registry": {
+    "dataset1_full_features_linear_regression": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__linear_regression.joblib",
+      "metrics": {
+        "mae": 1.6111213463123026,
+        "rmse": 2.0205515085050028,
+        "r2": 0.9889832909573145,
+        "mae_std": 0.08390881819023506,
+        "rmse_std": 0.10523235233597801
+      }
+    },
+    "dataset1_full_features_ridge_regression": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__ridge_regression.joblib",
+      "metrics": {
+        "mae": 1.61122225609473,
+        "rmse": 2.020696453297199,
+        "r2": 0.9889817103276002,
+        "mae_std": 0.0839140736730742,
+        "rmse_std": 0.10523990120636188
+      }
+    },
+    "dataset1_full_features_knn": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__knn.joblib",
+      "metrics": {
+        "mae": 2.3603,
+        "rmse": 2.9259357477566046,
+        "r2": 0.9768984245983586,
+        "mae_std": 0.12292679507209599,
+        "rmse_std": 0.1523856730324942
+      }
+    },
+    "dataset1_full_features_svr": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__svr.joblib",
+      "metrics": {
+        "mae": 1.7927646848433236,
+        "rmse": 2.2839033347856152,
+        "r2": 0.9859243822338378,
+        "mae_std": 0.09336898573326526,
+        "rmse_std": 0.11894798000240137
+      }
+    },
+    "dataset1_full_features_random_forest": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__random_forest.joblib",
+      "metrics": {
+        "mae": 1.8160763789682537,
+        "rmse": 2.274244950692249,
+        "r2": 0.9860431790904706,
+        "mae_std": 0.09458308218137722,
+        "rmse_std": 0.11844496165635517
+      }
+    },
+    "dataset1_full_features_xgboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__xgboost.joblib",
+      "metrics": {
+        "mae": 1.656009527683258,
+        "rmse": 2.0785389603576605,
+        "r2": 0.9883418841631926,
+        "mae_std": 0.0862466397690795,
+        "rmse_std": 0.1082523970805633
+      }
+    },
+    "dataset1_full_features_catboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__catboost.joblib",
+      "metrics": {
+        "mae": 1.6609053925512336,
+        "rmse": 2.081261368312703,
+        "r2": 0.9883113252631796,
+        "mae_std": 0.0865016213296126,
+        "rmse_std": 0.10839418282169458
+      }
+    },
+    "dataset1_full_features_adaboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__adaboost.joblib",
+      "metrics": {
+        "mae": 2.2732031849731764,
+        "rmse": 2.892031905982522,
+        "r2": 0.9774306949089102,
+        "mae_std": 0.11839070545118568,
+        "rmse_std": 0.15061992689432557
+      }
+    },
+    "dataset1_full_features_bagging_regressor": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__bagging_regressor.joblib",
+      "metrics": {
+        "mae": 1.8732970039682542,
+        "rmse": 2.352095891898376,
+        "r2": 0.9850712971303326,
+        "mae_std": 0.09756318981314958,
+        "rmse_std": 0.12249951688061284
+      }
+    },
+    "dataset1_full_features_weighted_voting": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/full_features__weighted_voting.joblib",
+      "metrics": {
+        "mae": 1.613795723147994,
+        "rmse": 2.0232648636372392,
+        "r2": 0.9889536828877148,
+        "mae_std": 0.08404810242242021,
+        "rmse_std": 0.10537366659700341
+      }
+    },
+    "dataset1_selected_features_linear_regression": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__linear_regression.joblib",
+      "metrics": {
+        "mae": 1.826902537629573,
+        "rmse": 2.2895242271160945,
+        "r2": 0.9858550142457649,
+        "mae_std": 0.09514691940002655,
+        "rmse_std": 0.11924072172151806
+      }
+    },
+    "dataset1_selected_features_ridge_regression": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__ridge_regression.joblib",
+      "metrics": {
+        "mae": 1.8269788729640588,
+        "rmse": 2.2896693769049596,
+        "r2": 0.9858532206794394,
+        "mae_std": 0.09515089502093028,
+        "rmse_std": 0.1192482812683344
+      }
+    },
+    "dataset1_selected_features_knn": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__knn.joblib",
+      "metrics": {
+        "mae": 1.9958,
+        "rmse": 2.5153846624323686,
+        "r2": 0.9829265674015899,
+        "mae_std": 0.10394326890856635,
+        "rmse_std": 0.13100376008402198
+      }
+    },
+    "dataset1_selected_features_svr": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__svr.joblib",
+      "metrics": {
+        "mae": 1.8626727295639012,
+        "rmse": 2.3404771173047756,
+        "r2": 0.9852184210856777,
+        "mae_std": 0.09700986692940869,
+        "rmse_std": 0.121894399427977
+      }
+    },
+    "dataset1_selected_features_random_forest": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__random_forest.joblib",
+      "metrics": {
+        "mae": 1.8712444586672108,
+        "rmse": 2.3522279808342987,
+        "r2": 0.9850696203518875,
+        "mae_std": 0.0974562911919584,
+        "rmse_std": 0.12250639620508748
+      }
+    },
+    "dataset1_selected_features_xgboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__xgboost.joblib",
+      "metrics": {
+        "mae": 1.844145649433136,
+        "rmse": 2.320695008401623,
+        "r2": 0.9854672379178331,
+        "mae_std": 0.09604495798456318,
+        "rmse_std": 0.120864127323909
+      }
+    },
+    "dataset1_selected_features_catboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__catboost.joblib",
+      "metrics": {
+        "mae": 1.8461773193595914,
+        "rmse": 2.3164720723715857,
+        "r2": 0.9855200799211874,
+        "mae_std": 0.09615076939527517,
+        "rmse_std": 0.12064419257325569
+      }
+    },
+    "dataset1_selected_features_adaboost": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__adaboost.joblib",
+      "metrics": {
+        "mae": 2.2732031849731764,
+        "rmse": 2.892031905982522,
+        "r2": 0.9774306949089102,
+        "mae_std": 0.11839070545118568,
+        "rmse_std": 0.15061992689432557
+      }
+    },
+    "dataset1_selected_features_bagging_regressor": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__bagging_regressor.joblib",
+      "metrics": {
+        "mae": 1.8742119114811235,
+        "rmse": 2.3593734294552364,
+        "r2": 0.9849787734604556,
+        "mae_std": 0.09761083911550285,
+        "rmse_std": 0.12287853834732541
+      }
+    },
+    "dataset1_selected_features_weighted_voting": {
+      "dataset": "dataset1",
+      "status": "integrated",
+      "artifact": "models/dataset1/selected_features__weighted_voting.joblib",
+      "metrics": {
+        "mae": 1.8250550968927208,
+        "rmse": 2.2894717784277074,
+        "r2": 0.9858556623083132,
+        "mae_std": 0.09505070283057906,
+        "rmse_std": 0.11923799014113881
+      }
+    },
+    "dataset2_original_weighted_voting": {
+      "dataset": "dataset2",
+      "status": "integrated",
+      "artifact": "models/phase03/full_features__weighted_voting.joblib",
+      "metrics": {
+        "mae": 0.9105617111292205,
+        "rmse": 2.027279656655424,
+        "r2": 0.709243598564978
+      }
+    },
+    "dataset2_equal_weighted_voting": {
+      "dataset": "dataset2",
+      "status": "integrated",
+      "artifact": "models/phase05/full_features__weighted_voting__equal.joblib",
+      "metrics": {
+        "mae": 0.6960174437077138,
+        "rmse": 1.9043561989789826,
+        "r2": 0.7434344578351021
+      }
+    },
+    "dataset2_adaptive_weighted_voting": {
+      "dataset": "dataset2",
+      "status": "integrated",
+      "artifact": "models/phase05/full_features__weighted_voting__adaptive_inverse_oof_rmse.joblib",
+      "metrics": {
+        "mae": 0.6889727448607512,
+        "rmse": 1.9007836396598534,
+        "r2": 0.7443961853265622
+      }
+    },
+    "dataset2_svr": {
+      "dataset": "dataset2",
+      "status": "integrated",
+      "artifact": "models/phase03/full_features__svr.joblib",
+      "metrics": {
+        "mae": 0.5475158207219919,
+        "rmse": 1.8493718966119796,
+        "r2": 0.758036160161349
+      }
+    }
+  },
+  "visualizations": {
+    "dataset2": [
+      "results/figures/04_weighted_voting_actual_vs_predicted.png",
+      "results/figures/04_weighted_voting_residuals.png",
+      "results/figures/04_metrics_comparison.png",
+      "results/figures/05_weighting_comparison.png"
+    ],
+    "dataset1": [
+      "results/phase06/dataset1_reproduction"
+    ]
+  },
+  "xai": {
+    "dataset2": {
+      "explained_model": "Dataset 2 full-feature Weighted Voting",
+      "shap": "results/experiments/phase04/shap_values.csv",
+      "lime": "results/experiments/phase04/lime_local_explanation.csv",
+      "lime_fidelity_r2": 0.08923880670758055
+    },
+    "dataset1": {
+      "status": "integrated",
+      "explained_models": [
+        "Dataset 1 full_features Weighted Voting",
+        "Dataset 1 selected_features Weighted Voting"
+      ]
+    }
+  },
+  "weighting": {
+    "original_normalized": [
+      0.4117647058823529,
+      0.4117647058823529,
+      0.058823529411764705,
+      0.058823529411764705,
+      0.058823529411764705
+    ],
+    "equal": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "adaptive_inverse_oof_rmse": [
+      0.19193030079617496,
+      0.19193064489754122,
+      0.20376390307909814,
+      0.20224748175536525,
+      0.2101276694718204
+    ]
+  },
+  "limitations": [
+    "Dataset 1 results are a separate local reproduction, not Nabil's original Colab measurements.",
+    "Dataset 1 retains 127 duplicate rows; 47 test rows are identical to training rows.",
+    "Dataset 1 Voting weights 7:7:1:1:1 are a documented replication assumption.",
+    "Dataset 2 test set was observed in Phase 03; Phase 05 weighting comparison is repeated test analysis.",
+    "Journal/paper metrics are external references, not local measurements.",
+    "Dataset 2 AdaBoost R2 is negative: -2.1692843929783083.",
+    "Dataset 2 LIME fidelity R2 is only 0.08923880670758055.",
+    "SHAP and LIME describe fitted prediction behavior, not causal effects."
+  ],
+  "dataset2_integrity": {
+    "status": "PASS",
+    "checks": {
+      "phase03_and_phase04_passed": true,
+      "raw_checksum_unchanged": true,
+      "split_integrity": true,
+      "phase03_models_unchanged": true,
+      "fold_isolation_and_fold_fitted_preprocessing": true,
+      "each_training_row_has_one_oof_prediction": true,
+      "weights_finite_positive_normalized": true,
+      "weights_frozen_before_test": true,
+      "baseline_metrics_consistent": true,
+      "baseline_predictions_consistent": true,
+      "all_metrics_and_predictions_finite": true,
+      "serialization_roundtrip": true,
+      "raw_inference_schema": true,
+      "comparison_figure_valid": true
+    },
+    "protocol": {
+      "dataset": "Dataset 2 full features only",
+      "members": [
+        "linear_regression",
+        "ridge_regression",
+        "catboost",
+        "xgboost",
+        "svr"
+      ],
+      "n_splits": 5,
+      "random_state": 42,
+      "adaptive_formula": "w_i = (1 / OOF_RMSE_i) / sum_j(1 / OOF_RMSE_j)",
+      "test_history_limitation": "The fixed test set was already evaluated in Phase 03. Phase 05 freezes weights from training OOF only, but its test comparison is a repeated analysis and not a pristine new generalization estimate."
+    },
+    "weights": {
+      "original": [
+        0.4117647058823529,
+        0.4117647058823529,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.058823529411764705
+      ],
+      "equal": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "adaptive_inverse_oof_rmse": [
+        0.19193030079617496,
+        0.19193064489754122,
+        0.20376390307909814,
+        0.20224748175536525,
+        0.2101276694718204
+      ]
+    },
+    "oof_rmse": {
+      "linear_regression": 2.3506200099205037,
+      "ridge_regression": 2.3506157956296727,
+      "catboost": 2.2141075958209253,
+      "xgboost": 2.2307086429252005,
+      "svr": 2.1470528212470996
+    },
+    "timing": {
+      "adaptive_weight_estimation_seconds": 37.9237042000168,
+      "final_fit_seconds": {
+        "original": 7.003719300002558,
+        "equal": 9.129813700012164,
+        "adaptive_inverse_oof_rmse": 9.988726200012024
+      },
+      "inference_seconds_1322_rows": {
+        "original": 1.5575210000097286,
+        "equal": 1.493401099985931,
+        "adaptive_inverse_oof_rmse": 1.4460611999966204
+      }
+    },
+    "results": [
+      {
+        "comparison_type": "weighting_strategy",
+        "name": "original",
+        "mae": 0.9105617111292205,
+        "rmse": 2.027279656655424,
+        "r2": 0.709243598564978,
+        "training_seconds": 7.003719300002558,
+        "weight_estimation_seconds": 0.0,
+        "inference_seconds_1322_rows": 1.5575210000097286,
+        "mae_improvement_abs_vs_original": 0.0,
+        "mae_improvement_pct_vs_original": 0.0,
+        "rmse_improvement_abs_vs_original": 0.0,
+        "rmse_improvement_pct_vs_original": 0.0,
+        "r2_improvement_abs_vs_original": 0.0,
+        "r2_improvement_pct_vs_original": 0.0
+      },
+      {
+        "comparison_type": "weighting_strategy",
+        "name": "equal",
+        "mae": 0.6960174437077138,
+        "rmse": 1.9043561989789826,
+        "r2": 0.7434344578351021,
+        "training_seconds": 9.129813700012164,
+        "weight_estimation_seconds": 0.0,
+        "inference_seconds_1322_rows": 1.493401099985931,
+        "mae_improvement_abs_vs_original": 0.21454426742150667,
+        "mae_improvement_pct_vs_original": 23.56174928061082,
+        "rmse_improvement_abs_vs_original": 0.1229234576764413,
+        "rmse_improvement_pct_vs_original": 6.0634682182545365,
+        "r2_improvement_abs_vs_original": 0.03419085927012411,
+        "r2_improvement_pct_vs_original": 4.820749787421829
+      },
+      {
+        "comparison_type": "weighting_strategy",
+        "name": "adaptive_inverse_oof_rmse",
+        "mae": 0.6889727448607512,
+        "rmse": 1.9007836396598534,
+        "r2": 0.7443961853265622,
+        "training_seconds": 9.988726200012024,
+        "weight_estimation_seconds": 37.9237042000168,
+        "inference_seconds_1322_rows": 1.4460611999966204,
+        "mae_improvement_abs_vs_original": 0.22158896626846925,
+        "mae_improvement_pct_vs_original": 24.335414454630293,
+        "rmse_improvement_abs_vs_original": 0.12649601699557045,
+        "rmse_improvement_pct_vs_original": 6.239692515055457,
+        "r2_improvement_abs_vs_original": 0.03515258676158417,
+        "r2_improvement_pct_vs_original": 4.956348824678695
+      },
+      {
+        "comparison_type": "local_benchmark",
+        "name": "phase03_svr",
+        "mae": 0.5475158207219919,
+        "rmse": 1.8493718966119796,
+        "r2": 0.758036160161349,
+        "training_seconds": 2.859848000021884,
+        "weight_estimation_seconds": 0.0,
+        "inference_seconds_1322_rows": 1.3627735000045504,
+        "mae_improvement_abs_vs_original": 0.36304589040722857,
+        "mae_improvement_pct_vs_original": 39.87054210274252,
+        "rmse_improvement_abs_vs_original": 0.17790776004344422,
+        "rmse_improvement_pct_vs_original": 8.775689109264473,
+        "r2_improvement_abs_vs_original": 0.04879256159637102,
+        "r2_improvement_pct_vs_original": 6.879520900166552
+      },
+      {
+        "comparison_type": "journal_benchmark",
+        "name": "journal_weighted_voting_table11",
+        "mae": 0.443,
+        "rmse": 1.7981,
+        "r2": 0.7716,
+        "training_seconds": null,
+        "weight_estimation_seconds": null,
+        "inference_seconds_1322_rows": null,
+        "mae_improvement_abs_vs_original": 0.46756171112922046,
+        "mae_improvement_pct_vs_original": 51.348712054823864,
+        "rmse_improvement_abs_vs_original": 0.22917965665542384,
+        "rmse_improvement_pct_vs_original": 11.30478747236684,
+        "r2_improvement_abs_vs_original": 0.06235640143502197,
+        "r2_improvement_pct_vs_original": 8.79195830053151
+      }
+    ],
+    "roundtrip": {
+      "original": true,
+      "equal": true,
+      "adaptive_inverse_oof_rmse": true
+    },
+    "integrity": {
+      "raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+      "split_sha256": "081f83a88991a2a79f7e4e7f7b52c413b58beefaa34ef037ce3f0516a879d6e7",
+      "phase03_model_sha256": {
+        "full_features__adaboost.joblib": "88ff36fd967dcfc404a85c44f116158d8cda6127286efd8abf9d6921ffad47a2",
+        "full_features__bagging_regressor.joblib": "4128ef1f42c680bc5e39bfefe3542674077bc9f168e313ac97f88054cda6bd7f",
+        "full_features__catboost.joblib": "7830deb13975aa99de04f99e1a6cf909956082bf9d5ae0363103362a4a6ed3aa",
+        "full_features__knn_regressor.joblib": "eb4fa1d9a4ff87574fde56a3825d9e5a649e42fbbc9b5f3237b7d04a3fcc3cef",
+        "full_features__linear_regression.joblib": "e71ee4b9fd24d09c94030f51970c1a070ac1bf1be50bef9700a78a5f24e1063a",
+        "full_features__random_forest.joblib": "a235b693ba31245f3347cc21ef9f916349f69350b72778b65bd9a7bf2052617e",
+        "full_features__ridge_regression.joblib": "45a11a37fb0426ce3c241124bc684baa0a8e62d79b07d3bc984c8389052dece8",
+        "full_features__svr.joblib": "ac1e5c9193dd31a5efdaa7e2795f6b59dffde2c70d75143bec2dbff9a434980d",
+        "full_features__weighted_voting.joblib": "6f8451871ccd7eae4c02a628bb4a001fad47311413cff32f2b46d0d781361728",
+        "full_features__xgboost.joblib": "1e6f39815b44da9093cc3f9a56fc60b5c5f3dbac972edae695709daf4c90f2b3",
+        "selected_features__adaboost.joblib": "1d24fc9bb54d6448d2897e12fd4931773a4629592b5a9ad3380bd9aa3cc8c82d",
+        "selected_features__bagging_regressor.joblib": "88241b65ec09e2f6cd618b6ddb4d4952efd51ec8763ff718b0618423691389a0",
+        "selected_features__catboost.joblib": "a00a8329f979d508d951850630fa2bd6502f83f4e958716bb33e53f18fdbe14a",
+        "selected_features__knn_regressor.joblib": "fddbc757505e2e9b1fd34510a66d5f3fbf886749ae41fe9f8f22464f3d0b6cdb",
+        "selected_features__linear_regression.joblib": "e69d69e30812a3bb07306a49529c9b57112a85c3667a0391e9c98581c84fcf00",
+        "selected_features__random_forest.joblib": "f42897444296f76de3da1dc868b6a14a6231eaad17a641a302de9efd6c37c897",
+        "selected_features__ridge_regression.joblib": "316d2a6f15d98667bf90a0b06f5c01c045ec4bc6c8f986dce00829aea6d59ea5",
+        "selected_features__svr.joblib": "d103e8acffddb5ddc2d264335ba1cc54a1b02cf487052b6bc8ef860fad6d3443",
+        "selected_features__weighted_voting.joblib": "c53aa3b9bccd3d6fe61d17506de3b3e48b343b123f34ec41262b662b4ac60170",
+        "selected_features__xgboost.joblib": "f692838179610e6af10d090834227c6ab375bdadf2e7ca0f3ddf8661b0929e4f"
+      }
+    },
+    "artifacts": {
+      "weight_estimation": "results/experiments/phase05/weight_estimation.json",
+      "oof_predictions": "results/experiments/phase05/adaptive_oof_predictions.csv",
+      "metrics": "results/metrics/phase05_weighting_metrics.csv",
+      "predictions_csv": "results/experiments/phase05/test_predictions.csv",
+      "predictions_parquet": "results/experiments/phase05/test_predictions.parquet",
+      "equal_pipeline": "models/phase05/full_features__weighted_voting__equal.joblib",
+      "adaptive_pipeline": "models/phase05/full_features__weighted_voting__adaptive_inverse_oof_rmse.joblib",
+      "original_pipeline": "models/phase03/full_features__weighted_voting.joblib",
+      "figure": "results/figures/05_weighting_comparison.png"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "checks": {
+    "phase03_was_pass": true,
+    "twenty_phase03_metrics_unchanged": true,
+    "phase03_prediction_consistency": true,
+    "xai_prediction_path_consistency": true,
+    "shap_shape": true,
+    "shap_finite": true,
+    "shap_additivity": true,
+    "lime_generated": true,
+    "lime_fidelity_finite": true,
+    "all_figures_valid": true,
+    "raw_checksum_unchanged": true,
+    "split_unchanged": true,
+    "phase03_models_unchanged": true,
+    "feature_order_preserved": true
+  },
+  "configuration": {
+    "seed": 42,
+    "explainer": "shap.KernelExplainer",
+    "background_size": 30,
+    "explained_test_samples": 20,
+    "shap_nsamples": 200,
+    "lime_num_samples": 2000,
+    "additivity_tolerance": 0.0001,
+    "representation": "Phase 03 preprocessor output; 19 original feature names, numeric standardized and categories ordinal-encoded."
+  },
+  "prediction_consistency": {
+    "pipeline_vs_internal_regressor_max_abs_difference": 1.4210854715202004e-14,
+    "pipeline_vs_phase03_saved_prediction_max_abs_difference": 0.0,
+    "recomputed_metrics": {
+      "mae": 0.9105617111292205,
+      "rmse": 2.027279656655424,
+      "r2": 0.709243598564978
+    }
+  },
+  "integrity": {
+    "raw_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+    "split_sha256": "081f83a88991a2a79f7e4e7f7b52c413b58beefaa34ef037ce3f0516a879d6e7",
+    "phase03_model_sha256": {
+      "full_features__adaboost.joblib": "88ff36fd967dcfc404a85c44f116158d8cda6127286efd8abf9d6921ffad47a2",
+      "full_features__bagging_regressor.joblib": "4128ef1f42c680bc5e39bfefe3542674077bc9f168e313ac97f88054cda6bd7f",
+      "full_features__catboost.joblib": "7830deb13975aa99de04f99e1a6cf909956082bf9d5ae0363103362a4a6ed3aa",
+      "full_features__knn_regressor.joblib": "eb4fa1d9a4ff87574fde56a3825d9e5a649e42fbbc9b5f3237b7d04a3fcc3cef",
+      "full_features__linear_regression.joblib": "e71ee4b9fd24d09c94030f51970c1a070ac1bf1be50bef9700a78a5f24e1063a",
+      "full_features__random_forest.joblib": "a235b693ba31245f3347cc21ef9f916349f69350b72778b65bd9a7bf2052617e",
+      "full_features__ridge_regression.joblib": "45a11a37fb0426ce3c241124bc684baa0a8e62d79b07d3bc984c8389052dece8",
+      "full_features__svr.joblib": "ac1e5c9193dd31a5efdaa7e2795f6b59dffde2c70d75143bec2dbff9a434980d",
+      "full_features__weighted_voting.joblib": "6f8451871ccd7eae4c02a628bb4a001fad47311413cff32f2b46d0d781361728",
+      "full_features__xgboost.joblib": "1e6f39815b44da9093cc3f9a56fc60b5c5f3dbac972edae695709daf4c90f2b3",
+      "selected_features__adaboost.joblib": "1d24fc9bb54d6448d2897e12fd4931773a4629592b5a9ad3380bd9aa3cc8c82d",
+      "selected_features__bagging_regressor.joblib": "88241b65ec09e2f6cd618b6ddb4d4952efd51ec8763ff718b0618423691389a0",
+      "selected_features__catboost.joblib": "a00a8329f979d508d951850630fa2bd6502f83f4e958716bb33e53f18fdbe14a",
+      "selected_features__knn_regressor.joblib": "fddbc757505e2e9b1fd34510a66d5f3fbf886749ae41fe9f8f22464f3d0b6cdb",
+      "selected_features__linear_regression.joblib": "e69d69e30812a3bb07306a49529c9b57112a85c3667a0391e9c98581c84fcf00",
+      "selected_features__random_forest.joblib": "f42897444296f76de3da1dc868b6a14a6231eaad17a641a302de9efd6c37c897",
+      "selected_features__ridge_regression.joblib": "316d2a6f15d98667bf90a0b06f5c01c045ec4bc6c8f986dce00829aea6d59ea5",
+      "selected_features__svr.joblib": "d103e8acffddb5ddc2d264335ba1cc54a1b02cf487052b6bc8ef860fad6d3443",
+      "selected_features__weighted_voting.joblib": "c53aa3b9bccd3d6fe61d17506de3b3e48b343b123f34ec41262b662b4ac60170",
+      "selected_features__xgboost.joblib": "f692838179610e6af10d090834227c6ab375bdadf2e7ca0f3ddf8661b0929e4f"
+    }
+  },
+  "shap": {
+    "shape": [
+      20,
+      19
+    ],
+    "expected_value": 67.72882375524112,
+    "max_additivity_absolute_error": 1.4210854715202004e-14,
+    "mean_additivity_absolute_error": 7.105427357601002e-16,
+    "ranking": [
+      {
+        "feature": "Attendance",
+        "mean_abs_shap": 2.321786441642386,
+        "mean_shap": -0.9539015808166992
+      },
+      {
+        "feature": "Hours_Studied",
+        "mean_abs_shap": 1.102040953862113,
+        "mean_shap": 0.21150755097016516
+      },
+      {
+        "feature": "Previous_Scores",
+        "mean_abs_shap": 0.53935301773848,
+        "mean_shap": 0.11184734561836977
+      },
+      {
+        "feature": "Tutoring_Sessions",
+        "mean_abs_shap": 0.3892201833342391,
+        "mean_shap": -0.18693702759158548
+      },
+      {
+        "feature": "Peer_Influence",
+        "mean_abs_shap": 0.3077077434944965,
+        "mean_shap": 0.015805325608496377
+      },
+      {
+        "feature": "Parental_Involvement",
+        "mean_abs_shap": 0.28607416984465844,
+        "mean_shap": 0.029385346915973366
+      },
+      {
+        "feature": "Access_to_Resources",
+        "mean_abs_shap": 0.2846868177173418,
+        "mean_shap": 0.11962821851256975
+      },
+      {
+        "feature": "Distance_from_Home",
+        "mean_abs_shap": 0.27724909599124004,
+        "mean_shap": 0.1948494604012446
+      },
+      {
+        "feature": "Extracurricular_Activities",
+        "mean_abs_shap": 0.21618678982952177,
+        "mean_shap": -0.028498405894598955
+      },
+      {
+        "feature": "Teacher_Quality",
+        "mean_abs_shap": 0.15407801945762084,
+        "mean_shap": 0.15407801945762084
+      },
+      {
+        "feature": "Physical_Activity",
+        "mean_abs_shap": 0.10356298712295246,
+        "mean_shap": 0.04052667884120724
+      },
+      {
+        "feature": "Family_Income",
+        "mean_abs_shap": 0.09459283298984733,
+        "mean_shap": 0.03509735247277845
+      },
+      {
+        "feature": "Parental_Education_Level",
+        "mean_abs_shap": 0.04178549558390797,
+        "mean_shap": 0.04154712138361527
+      },
+      {
+        "feature": "Motivation_Level",
+        "mean_abs_shap": 0.02244817870110343,
+        "mean_shap": 0.02244817870110343
+      },
+      {
+        "feature": "Sleep_Hours",
+        "mean_abs_shap": 0.008460539361228927,
+        "mean_shap": -0.00595811711271992
+      },
+      {
+        "feature": "Internet_Access",
+        "mean_abs_shap": 0.0055883710392961305,
+        "mean_shap": 0.0055883710392961305
+      },
+      {
+        "feature": "Gender",
+        "mean_abs_shap": 0.001104559884023556,
+        "mean_shap": 0.001104559884023556
+      },
+      {
+        "feature": "School_Type",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0
+      },
+      {
+        "feature": "Learning_Disabilities",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0
+      }
+    ]
+  },
+  "lime": {
+    "sample_row_position": 743,
+    "fidelity_r2": 0.08923880670758055,
+    "model_prediction": 65.13619009668747,
+    "local_prediction": 65.33115894669415
+  },
+  "artifacts": {
+    "figures": [
+      "results\\figures\\04_metrics_comparison.png",
+      "results\\figures\\04_paper_vs_replication_r2.png",
+      "results\\figures\\04_full_vs_selected_change.png",
+      "results\\figures\\04_weighted_voting_actual_vs_predicted.png",
+      "results\\figures\\04_weighted_voting_residuals.png",
+      "results\\figures\\04_adaboost_diagnostic.png",
+      "results\\figures\\04_shap_beeswarm.png",
+      "results\\figures\\04_shap_feature_importance.png",
+      "results\\figures\\04_shap_waterfall_sample.png",
+      "results\\figures\\04_lime_local_explanation.png"
+    ],
+    "shap_values": "results/experiments/phase04/shap_values.csv",
+    "shap_importance": "results/experiments/phase04/shap_feature_importance.csv",
+    "shap_local": "results/experiments/phase04/shap_local_explanation.csv",
+    "lime_local": "results/experiments/phase04/lime_local_explanation.csv",
+    "raw_samples": "results/experiments/phase04/xai_explained_raw_samples.csv",
+    "local_summary": "results/experiments/phase04/local_explanation_summary.json",
+    "adaboost_diagnostic": "results/experiments/phase04/adaboost_diagnostic.json"
+  },
+  "limitations": [
+    "Kernel SHAP uses 30 training background rows and 20 fixed test rows for bounded CPU cost; global ranking estimates are sample-dependent.",
+    "XAI operates on the model-ready representation to avoid invalid perturbations of raw strings; categorical contributions refer to ordinal codes learned in Phase 02.",
+    "LIME fidelity is local surrogate R2 and does not establish causal validity.",
+    "Explanations describe the fixed local replication model, whose accuracy differs from the journal results."
+  ]
+}

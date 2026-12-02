@@ -1,0 +1,161 @@
+{
+  "row_position": 743,
+  "actual_exam_score": 65.0,
+  "pipeline_prediction_exam_score": 65.13619009668747,
+  "shap_expected_value_exam_score": 67.72882375524112,
+  "shap_reconstructed_prediction": 65.13619009668747,
+  "shap_additivity_absolute_error": 0.0,
+  "lime_local_prediction": 65.33115894669415,
+  "lime_model_prediction": 65.13619009668747,
+  "lime_fidelity_r2": 0.08923880670758055,
+  "top_shap_contributions": [
+    {
+      "feature": "Attendance",
+      "transformed_value": -0.7704071906801059,
+      "shap_contribution": -2.387200013447185
+    },
+    {
+      "feature": "Peer_Influence",
+      "transformed_value": 0.0,
+      "shap_contribution": -0.6944914657729656
+    },
+    {
+      "feature": "Previous_Scores",
+      "transformed_value": 0.8287913542033393,
+      "shap_contribution": 0.4431410337423311
+    },
+    {
+      "feature": "Distance_from_Home",
+      "transformed_value": 2.0,
+      "shap_contribution": 0.40965958308014117
+    },
+    {
+      "feature": "Physical_Activity",
+      "transformed_value": 1.964909018690601,
+      "shap_contribution": 0.3624547235917343
+    },
+    {
+      "feature": "Extracurricular_Activities",
+      "transformed_value": 0.0,
+      "shap_contribution": -0.3316355045735237
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "transformed_value": -0.405017413468854,
+      "shap_contribution": -0.24565743938847473
+    },
+    {
+      "feature": "Parental_Involvement",
+      "transformed_value": 2.0,
+      "shap_contribution": -0.24560740415932086
+    },
+    {
+      "feature": "Motivation_Level",
+      "transformed_value": 0.0,
+      "shap_contribution": 0.23724975913612675
+    },
+    {
+      "feature": "Family_Income",
+      "transformed_value": 2.0,
+      "shap_contribution": -0.14054693076251468
+    }
+  ],
+  "lime_contributions": [
+    {
+      "rank": 1,
+      "condition": "-0.86 < Attendance <= 0.01",
+      "contribution": -1.0051264019645045
+    },
+    {
+      "rank": 2,
+      "condition": "Tutoring_Sessions <= -0.41",
+      "contribution": -0.8993792892548156
+    },
+    {
+      "rank": 3,
+      "condition": "Internet_Access=Yes",
+      "contribution": 0.784635421206373
+    },
+    {
+      "rank": 4,
+      "condition": "Peer_Influence=Negative",
+      "contribution": -0.7281577625826343
+    },
+    {
+      "rank": 5,
+      "condition": "Learning_Disabilities=No",
+      "contribution": 0.5675173201983202
+    },
+    {
+      "rank": 6,
+      "condition": "Parental_Involvement=Medium",
+      "contribution": -0.5589723955510914
+    },
+    {
+      "rank": 7,
+      "condition": "-0.66 < Hours_Studied <= 0.01",
+      "contribution": -0.5493369474092911
+    },
+    {
+      "rank": 8,
+      "condition": "Physical_Activity > 1.00",
+      "contribution": 0.5178508175452444
+    },
+    {
+      "rank": 9,
+      "condition": "Distance_from_Home=Near",
+      "contribution": 0.45095802741506386
+    },
+    {
+      "rank": 10,
+      "condition": "Extracurricular_Activities=No",
+      "contribution": -0.43998131085087216
+    },
+    {
+      "rank": 11,
+      "condition": "Motivation_Level=High",
+      "contribution": 0.36776968201712285
+    },
+    {
+      "rank": 12,
+      "condition": "-0.70 < Sleep_Hours <= -0.02",
+      "contribution": 0.2234922207177198
+    },
+    {
+      "rank": 13,
+      "condition": "School_Type=Public",
+      "contribution": -0.20903876366968388
+    },
+    {
+      "rank": 14,
+      "condition": "-0.00 < Previous_Scores <= 0.90",
+      "contribution": 0.20352919773154413
+    },
+    {
+      "rank": 15,
+      "condition": "Gender=Male",
+      "contribution": -0.16329060547082017
+    },
+    {
+      "rank": 16,
+      "condition": "Family_Income=Medium",
+      "contribution": -0.12950380007484738
+    },
+    {
+      "rank": 17,
+      "condition": "Teacher_Quality=Medium",
+      "contribution": -0.12123067826286393
+    },
+    {
+      "rank": 18,
+      "condition": "Access_to_Resources=Low",
+      "contribution": -0.10529088249868314
+    },
+    {
+      "rank": 19,
+      "condition": "Parental_Education_Level=High School",
+      "contribution": -0.09048169593618786
+    }
+  ],
+  "warning": "SHAP and LIME contributions describe this fitted prediction function, not causal effects."
+}

@@ -1,0 +1,16 @@
+{
+  "explained_model": "Dataset 1 Selected Features Weighted Voting",
+  "lime_fidelity_r2": 0.06824310407670475,
+  "local_prediction": 54.98805111641726,
+  "actual": 51.0,
+  "terms": [
+    [
+      "54.75 < Previous Scores <= 70.00",
+      -9.498167516222747
+    ],
+    [
+      "3.00 < Hours Studied <= 5.00",
+      -2.2071845139687927
+    ]
+  ]
+}

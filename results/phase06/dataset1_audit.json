@@ -1,0 +1,94 @@
+{
+  "dataset": "dataset1",
+  "status": "integrated",
+  "provenance": "Nabil incoming resources",
+  "files": [
+    {
+      "path": "incoming/nabil/EduPredict_Nabil_Dataset1.ipynb",
+      "sha256": "af99c63ab720e5f0fc131e7461656fb56169975f159c0a4f9e6e29b4fea01b8c",
+      "bytes": 16257
+    },
+    {
+      "path": "incoming/nabil/Laporan_Pengerjaan_Nabil_EduPredict.pdf",
+      "sha256": "8722965174a84ada5407309c2acd17eb2f2423bc75c76c6211caa04505fe3813",
+      "bytes": 348391
+    },
+    {
+      "path": "incoming/nabil/output_dataset1_nabil.zip",
+      "sha256": "8fde8a41add989d0495ac48d206c506fdde4cab7c428fbbde4774efc97b42bd2",
+      "bytes": 19798177
+    },
+    {
+      "path": "incoming/nabil/revised/EduPredict_Nabil_Dataset1_revisi.zip",
+      "sha256": "6d4c6958d4168abb5528079a05f74294ecdbfeee9800f2f283205d509636fd1e",
+      "bytes": 60905
+    },
+    {
+      "path": "incoming/nabil/revised/output_dataset1_nabil (1).zip",
+      "sha256": "a85b8277f7f9c647ed46dfffb38a7bc5a985e8ab1666a9d19e6bacdf0ac682d5",
+      "bytes": 16958755
+    },
+    {
+      "path": "incoming/nabil/Student_Performance.csv",
+      "sha256": "93793b00d9026d0b4907df0ca9f88b3696747c7496679d35833bb0fbf9fb57cf",
+      "bytes": 175071
+    }
+  ],
+  "raw_csv": {
+    "shape": [
+      10000,
+      6
+    ],
+    "target": "Performance Index",
+    "features": [
+      "Hours Studied",
+      "Previous Scores",
+      "Extracurricular Activities",
+      "Sleep Hours",
+      "Sample Question Papers Practiced"
+    ],
+    "missing_values": 0,
+    "duplicate_rows": 127
+  },
+  "preprocessing": {
+    "order": "encode categorical, 80/20 split, training-fitted StandardScaler",
+    "label_encoding": {
+      "Extracurricular Activities": {
+        "No": 0,
+        "Yes": 1
+      }
+    },
+    "scaled_features": [
+      "Hours Studied",
+      "Previous Scores",
+      "Sleep Hours",
+      "Sample Question Papers Practiced"
+    ],
+    "target_scaled": false
+  },
+  "metrics_scale": "raw target 0-100",
+  "paper_vs_replication_metrics": {
+    "source": "incoming/nabil/hasil_evaluasi_dataset1",
+    "voting_regressor": {
+      "provisional_mae": 1.6142370002519029,
+      "provisional_rmse": 2.0228818342075487,
+      "provisional_r2": 0.9889578649047338,
+      "provisional_mae_std": 0.08407108457728278,
+      "provisional_rmse_std": 0.10535371803952756
+    }
+  },
+  "xai": {
+    "shap": "Kernel SHAP for provisional Voting Regressor",
+    "lime": "Low-fidelity status is not reported in supplied CSV; only provisional terms are present",
+    "sample": "LIME test index 0"
+  },
+  "archive_integrity": {
+    "status": "PASS",
+    "crc_bad_entry": null,
+    "entry_count": 25
+  },
+  "dependency_provenance": "Colab; exact scikit-learn, xgboost, catboost, shap, lime, and joblib versions not supplied",
+  "compatibility": "not established",
+  "revised_artifacts": "Found at incoming/nabil/revised/output_dataset1_nabil (1).zip; SHA-256 a85b8277f7f9c647ed46dfffb38a7bc5a985e8ab1666a9d19e6bacdf0ac682d5. Original figures are displayed with explicit provenance.",
+  "integration_decision": "Original Nabil figures are integrated for presentation. Website inference continues to use project-validated serialized pipelines; external joblib compatibility is not assumed."
+}

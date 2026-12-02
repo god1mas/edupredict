@@ -1,0 +1,22 @@
+{
+  "source": "incoming/nabil/revised/output_dataset1_nabil (1).zip",
+  "source_sha256": "a85b8277f7f9c647ed46dfffb38a7bc5a985e8ab1666a9d19e6bacdf0ac682d5",
+  "owner": "Nabil",
+  "purpose": "Original Dataset 1 visual outputs displayed by the Streamlit presentation layer",
+  "figures": [
+    "actual_vs_predicted_dataset1.png",
+    "actual_vs_predicted_dataset1_selected.png",
+    "eda_distribusi_korelasi.png",
+    "lime_sampel0_dataset1.png",
+    "lime_sampel0_dataset1_selected.png",
+    "perbandingan_model_dataset1.png",
+    "perbandingan_model_dataset1_selected.png",
+    "shap_bar_dataset1.png",
+    "shap_bar_dataset1_selected.png",
+    "shap_summary_dataset1.png",
+    "shap_summary_dataset1_selected.png",
+    "shap_waterfall_sampel0_dataset1.png",
+    "shap_waterfall_sampel0_dataset1_selected.png"
+  ],
+  "inference_note": "Website inference uses project-validated serialized pipelines. Visual provenance does not establish binary model equivalence with the original Colab runtime."
+}

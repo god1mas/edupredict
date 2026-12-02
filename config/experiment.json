@@ -1,0 +1,19 @@
+{
+  "dataset": "student_performance_factors",
+  "target": "Exam_Score",
+  "random_state": 42,
+  "train_fraction": 0.8,
+  "test_fraction": 0.2,
+  "execution_device": "cpu",
+  "reproducibility": {
+    "split_once_before_fitting": true,
+    "fit_preprocessing_on_training_only": true,
+    "select_features_on_training_only": true,
+    "select_models_and_weights_on_training_only": true,
+    "test_set_for_final_evaluation_only": true
+  },
+  "notes": {
+    "random_state": "Project assumption; no seed was confirmed in the research paper.",
+    "train_test_split": "80/20 split is stated in the paper."
+  }
+}

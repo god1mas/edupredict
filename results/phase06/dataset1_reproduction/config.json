@@ -1,0 +1,65 @@
+{
+  "dataset": "dataset1",
+  "source_revision_zip": "incoming/nabil/revised/EduPredict_Nabil_Dataset1_revisi.zip",
+  "raw_csv": "data/raw/StudentPerformanceDataset1.csv",
+  "raw_csv_sha256": "93793b00d9026d0b4907df0ca9f88b3696747c7496679d35833bb0fbf9fb57cf",
+  "random_state": 42,
+  "test_fraction": 0.2,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "full_features": [
+    "Hours Studied",
+    "Previous Scores",
+    "Sleep Hours",
+    "Sample Question Papers Practiced",
+    "Extracurricular Activities"
+  ],
+  "selected_features": [
+    "Previous Scores",
+    "Hours Studied"
+  ],
+  "voting_weights": [
+    7.0,
+    7.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "weights_note": "Documented 7:7:1:1:1 assumption; not tuned.",
+  "xgb_params": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "min_child_weight": 1,
+    "gamma": 0,
+    "subsample": 0.8,
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": 1,
+    "tree_method": "hist"
+  },
+  "xgb_params_source": "User-specified correction from research paper page 6",
+  "duplicates": {
+    "extra_duplicate_rows": 127,
+    "rows_with_duplicate_partner": 253,
+    "train_duplicate_rows": 76,
+    "test_duplicate_rows": 4,
+    "test_rows_identical_to_train": 47,
+    "test_overlap_fraction": 0.0235
+  },
+  "cv": "Five-fold shuffled training-only KFold; preprocessing fitted in each fold",
+  "environment": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Project\\edupredict\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "catboost": "1.2.10",
+      "shap": "0.54.1",
+      "lime": "0.2.0.1",
+      "joblib": "1.6.0"
+    }
+  }
+}

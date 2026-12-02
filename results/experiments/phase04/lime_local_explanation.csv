@@ -1,0 +1,20 @@
+rank,condition,contribution
+1,-0.86 < Attendance <= 0.01,-1.0051264019645045
+2,Tutoring_Sessions <= -0.41,-0.8993792892548156
+3,Internet_Access=Yes,0.784635421206373
+4,Peer_Influence=Negative,-0.7281577625826343
+5,Learning_Disabilities=No,0.5675173201983202
+6,Parental_Involvement=Medium,-0.5589723955510914
+7,-0.66 < Hours_Studied <= 0.01,-0.5493369474092911
+8,Physical_Activity > 1.00,0.5178508175452444
+9,Distance_from_Home=Near,0.45095802741506386
+10,Extracurricular_Activities=No,-0.43998131085087216
+11,Motivation_Level=High,0.36776968201712285
+12,-0.70 < Sleep_Hours <= -0.02,0.2234922207177198
+13,School_Type=Public,-0.20903876366968388
+14,-0.00 < Previous_Scores <= 0.90,0.20352919773154413
+15,Gender=Male,-0.16329060547082017
+16,Family_Income=Medium,-0.12950380007484738
+17,Teacher_Quality=Medium,-0.12123067826286393
+18,Access_to_Resources=Low,-0.10529088249868314
+19,Parental_Education_Level=High School,-0.09048169593618786
