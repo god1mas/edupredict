@@ -1,0 +1,166 @@
+{
+  "dataset": "dataset2",
+  "target": "Exam_Score",
+  "features": [
+    {
+      "name": "Hours_Studied",
+      "type": "numeric",
+      "range": [
+        1.0,
+        44.0
+      ]
+    },
+    {
+      "name": "Attendance",
+      "type": "numeric",
+      "range": [
+        60.0,
+        100.0
+      ]
+    },
+    {
+      "name": "Sleep_Hours",
+      "type": "numeric",
+      "range": [
+        4.0,
+        10.0
+      ]
+    },
+    {
+      "name": "Previous_Scores",
+      "type": "numeric",
+      "range": [
+        50.0,
+        100.0
+      ]
+    },
+    {
+      "name": "Tutoring_Sessions",
+      "type": "numeric",
+      "range": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Physical_Activity",
+      "type": "numeric",
+      "range": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "name": "Parental_Involvement",
+      "type": "categorical",
+      "allowed_values": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    {
+      "name": "Access_to_Resources",
+      "type": "categorical",
+      "allowed_values": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    {
+      "name": "Extracurricular_Activities",
+      "type": "categorical",
+      "allowed_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Motivation_Level",
+      "type": "categorical",
+      "allowed_values": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    {
+      "name": "Internet_Access",
+      "type": "categorical",
+      "allowed_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Family_Income",
+      "type": "categorical",
+      "allowed_values": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    {
+      "name": "Teacher_Quality",
+      "type": "categorical",
+      "allowed_values": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    {
+      "name": "School_Type",
+      "type": "categorical",
+      "allowed_values": [
+        "Private",
+        "Public"
+      ]
+    },
+    {
+      "name": "Peer_Influence",
+      "type": "categorical",
+      "allowed_values": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ]
+    },
+    {
+      "name": "Learning_Disabilities",
+      "type": "categorical",
+      "allowed_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Parental_Education_Level",
+      "type": "categorical",
+      "allowed_values": [
+        "College",
+        "High School",
+        "Postgraduate"
+      ]
+    },
+    {
+      "name": "Distance_from_Home",
+      "type": "categorical",
+      "allowed_values": [
+        "Far",
+        "Moderate",
+        "Near"
+      ]
+    },
+    {
+      "name": "Gender",
+      "type": "categorical",
+      "allowed_values": [
+        "Female",
+        "Male"
+      ]
+    }
+  ]
+}
